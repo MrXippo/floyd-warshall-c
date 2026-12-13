@@ -2,7 +2,7 @@
 #include <stdbool.h>
 #include <stdio.h>
 #include <stdlib.h>
-
+#include "include/apsp.h"
 
 bool isNull(int **matrix) {
   if (matrix == NULL) {
